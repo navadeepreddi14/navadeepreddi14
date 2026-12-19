@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 264" width="1100" height="264" role="img" aria-labelledby="title">
+<title id="title">Navadeep Kumar Reddi — Java full stack developer and backend engineer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#071427"/><stop offset="1" stop-color="#10365c"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#95dfff" opacity=".24"/></pattern>
+</defs>
+<rect width="1100" height="264" rx="22" fill="url(#bg)"/>
+<rect x="693" width="400" height="264" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="48" y="61" fill="#66e6f6" font-size="18" font-weight="bold" letter-spacing="3">JAVA  /  FULL STACK DEVELOPMENT</text>
+<text x="44" y="137" fill="#f7fbff" font-size="54" font-weight="bold" letter-spacing="-2">Navadeep Kumar Reddi</text>
+<text x="48" y="195" fill="#c4e3fb" font-size="24">Backend engineering · Spring Boot · React</text>
+</g>
+<g fill="#0a2544" stroke-width="3" stroke-linejoin="round">
+<path transform="translate(0 74)" d="M793 86 905 35 1017 86 905 137Z" stroke="#4797ff"/><path transform="translate(0 37)" d="M793 86 905 35 1017 86 905 137Z" stroke="#5ed5f9"/><path transform="translate(0 0)" d="M793 86 905 35 1017 86 905 137Z" stroke="#93fff3"/>
+<path d="m887 75-23 11 23 11m36-22 23 11-23 11m-13-28-10 34" stroke="#93fff3" fill="none" stroke-linecap="round" stroke-width="5"/>
+</g></svg>
