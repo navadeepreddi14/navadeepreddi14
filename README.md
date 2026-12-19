@@ -1,24 +1,21 @@
-# Navadeep Kumar Reddi
+![Navadeep Kumar Reddi · Java full stack developer and backend engineer](assets/header.svg)
 
-**Java Full Stack Developer** · India · Open to Java backend and full-stack roles
+**Open to Java backend and full-stack roles in India** · [Portfolio](https://navadeepreddi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/reddi-navadeep-kumar-802945272/) · [LeetCode](https://leetcode.com/u/Navadeep_reddi/)
 
-[Portfolio](https://navadeepreddi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/reddi-navadeep-kumar-802945272/) · [LeetCode](https://leetcode.com/u/Navadeep_reddi/)
+## What happens when two mechanics accept the same request?
 
-I build Spring Boot APIs and React interfaces. While building RescueLink, I had to answer a question that cut across both layers.
+That question shapes how I build [RescueLink](https://github.com/navadeepreddi14/RescueLink). A driver needs one confirmed mechanic, and both mechanics need to see the outcome. I work on the Spring Boot API, database transactions and React screens that connect those decisions.
 
-> **What should a mechanic see if a driver’s request expires while it’s open on screen?**
-
-I traced the expiry time from the database through the API to the status shown in the browser. That’s the part of backend development I enjoy most — figuring out how a small decision about data changes what people see and do.
+I also traced a request’s expiry time from the database to the browser so drivers and mechanics see consistent deadlines across time zones.
 
 ## Selected work
 
-### [RescueLink](https://rescuelink-theta.vercel.app/) · Roadside assistance
-
-I built a Spring Boot API and React dashboards for drivers and mechanics. The app tracks requests from creation through assignment and service updates. I worked on keeping expiry times consistent across time zones.
-
-### [CareBridge](https://github.com/navadeepreddi14/carebridge) · Healthcare appointments
-
-I used Java Servlets and MySQL to connect appointment scheduling, consultations and prescriptions. Patients, receptionists and doctors each have a different view of the appointment workflow.
+| Project | Engineering focus |
+| --- | --- |
+| **[RescueLink](https://github.com/navadeepreddi14/RescueLink)** · [Demo](https://rescuelink-theta.vercel.app/) | Coordinate roadside assistance, assignment and live status updates with Spring Boot, React and WebSocket. |
+| **[CareBridge](https://github.com/navadeepreddi14/carebridge)** | Follow a patient’s appointment from booking through consultation and prescription using Servlets, JSP and JDBC. |
+| **[NexaSphere](https://github.com/navadeepreddi14/NexaSphere)** | Connect a React employee directory to department and employee APIs backed by MySQL. |
+| **[Danny’s Diner](https://github.com/navadeepreddi14/data-analytics)** | Explore customer visits, order value and loyalty rules with SQL and Power BI. |
 
 ## Tools I use
 
@@ -28,5 +25,12 @@ I used Java Servlets and MySQL to connect appointment scheduling, consultations 
 | Data | SQL, MySQL, Flyway |
 | Frontend | React, JavaScript, HTML, CSS |
 | Development | Git, GitHub, Maven, Vite |
+| Analysis | Python, pandas, scikit-learn · [ML labs](https://github.com/navadeepreddi14/ML_Lab) |
 
-**Education** · B.Tech, Computer Science and Engineering (Data Science), Kakinada Institute of Engineering and Technology, 2026
+## On my workbench
+
+I’m learning how to test concurrent requests, reduce unnecessary database queries and keep API errors useful to the person using the app.
+
+**Education** · B.Tech in Computer Science and Engineering (Data Science), Kakinada Institute of Engineering and Technology, 2026.
+
+[Explore my repositories →](https://github.com/navadeepreddi14?tab=repositories)
